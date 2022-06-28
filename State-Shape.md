@@ -1,5 +1,4 @@
 # Example State Shape
-
 ```
 store = {
     session: {},
