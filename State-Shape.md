@@ -1,3 +1,4 @@
+# Example State Shape
 ```
 store = {
     session: {},
@@ -23,3 +24,5 @@ store = {
         },
     allImages: [array of images for the splash page potentially, or all images for a specific album]
 }"
+
+# My state shape
