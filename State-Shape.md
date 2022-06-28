@@ -1,4 +1,5 @@
-```store = {
+```
+store = {
     session: {},
     userAlbums: {
         albumId: {
